@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kneadly icon: layered lotus flower. Also used as the themed (monochrome) layer. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back petals (softer white for depth) -->
+    <group android:pivotX="54" android:pivotY="74" android:rotation="-58">
+        <path android:fillColor="#99FFFFFF"
+            android:pathData="M54,74 C44,60 46,48 54,41 C62,48 64,60 54,74 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="74" android:rotation="58">
+        <path android:fillColor="#99FFFFFF"
+            android:pathData="M54,74 C44,60 46,48 54,41 C62,48 64,60 54,74 Z" />
+    </group>
+
+    <!-- Middle petals -->
+    <group android:pivotX="54" android:pivotY="74" android:rotation="-30">
+        <path android:fillColor="#D9FFFFFF"
+            android:pathData="M54,74 C46.5,58 48,43 54,34 C60,43 61.5,58 54,74 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="74" android:rotation="30">
+        <path android:fillColor="#D9FFFFFF"
+            android:pathData="M54,74 C46.5,58 48,43 54,34 C60,43 61.5,58 54,74 Z" />
+    </group>
+
+    <!-- Center petal (brightest) -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M54,74 C45.5,57 47.5,40 54,30 C60.5,40 62.5,57 54,74 Z" />
+
+    <!-- Water ripples beneath the flower -->
+    <path android:pathData="M40,85 L50,85"
+        android:strokeColor="#80FFFFFF" android:strokeWidth="2.5" android:strokeLineCap="round" />
+    <path android:pathData="M58,85 L68,85"
+        android:strokeColor="#80FFFFFF" android:strokeWidth="2.5" android:strokeLineCap="round" />
+</vector>
